@@ -18,6 +18,9 @@ Horizons combines both:
 - Build 3D worlds  
 - Design gameplay with nodes  
 
+<img width="889" height="634" alt="pancakerock" src="https://github.com/user-attachments/assets/ec4f7e6e-637c-4b71-b2fc-8e7812cfcd78" />
+
+
 ### Platform
 - Run and play experiences  
 - Connect with other users  
@@ -30,7 +33,8 @@ Download the Horizons Installer to get access to both the Studio and Platform.
 ## Node System
 
 Horizons uses a visual node-based scripting system to control gameplay, logic, and interactions without traditional coding.
-<img width="1053" height="444" alt="node" src="https://github.com/user-attachments/assets/ecc81505-e674-48e5-beb0-ca8f31a35bac" />
+
+<img width="837" height="249" alt="node" src="https://github.com/user-attachments/assets/d8cfb770-1880-4c40-9014-4f54403da5f2" />
 
 
 ## Status
