@@ -26,6 +26,8 @@ Horizons combines both:
 - Connect with other users  
 - Share and access creations  
 
+<img width="466" height="331" alt="logicgates" src="https://github.com/user-attachments/assets/79f4b1d6-ebf4-4dcc-b55f-3f2b6ef1736c" />
+
 ## Getting Started
 
 Download the Horizons Installer to get access to both the Studio and Platform.
