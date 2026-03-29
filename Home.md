@@ -30,6 +30,8 @@ Download the Horizons Installer to get access to both the Studio and Platform.
 ## Node System
 
 Horizons uses a visual node-based scripting system to control gameplay, logic, and interactions without traditional coding.
+<img width="1053" height="444" alt="node" src="https://github.com/user-attachments/assets/ecc81505-e674-48e5-beb0-ca8f31a35bac" />
+
 
 ## Status
 
