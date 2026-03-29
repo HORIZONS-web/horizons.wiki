@@ -1,32 +1,36 @@
-# Horizons Wiki
-Horizons is a modern game engine and creation platform with easy node-based scripting for building and sharing interactive experiences.
+# Horizons
+
+**Horizons is a 3D multiplayer game platform and creation studio with easy node-based scripting, designed for building, playing, and sharing interactive experiences.**
+
+## Features
+
+- 3D world creation  
+- Real-time multiplayer  
+- Node-based scripting system  
+- Create, publish, and play in one platform  
+
+## Platform + Studio
+
+Horizons combines both:
+
+### Studio
+- Used to create and edit projects  
+- Build 3D worlds  
+- Design gameplay with nodes  
+
+### Platform
+- Run and play experiences  
+- Connect with other users  
+- Share and access creations  
 
 ## Getting Started
 
-Download and install the Horizons Installer to get started.
-Launch Horizons Studio to create and manage projects.
+Download the Horizons Installer to get access to both the Studio and Platform.
 
-## Core Components
-### Studio
+## Node System
 
-Used to create and edit projects, build scenes, and design logic using the node system.
-
-### Player
-
-Runs and tests your created projects.
-
-## Node-Based Scripting
-
-Horizons uses a visual node system to create logic without traditional coding.
-
-- Nodes represent actions, events, or data
-- Nodes connect to define behavior
-- Designed to be simple and flexible
-## Projects
-
-Projects contain all assets, logic, and settings for a game or experience.
-You can create, edit, and run projects within Horizons Studio.
+Horizons uses a visual node-based scripting system to control gameplay, logic, and interactions without traditional coding.
 
 ## Status
 
-Horizons is currently in early development. Features are actively being added and improved.
+Horizons is currently in early development and actively expanding.
