@@ -18,15 +18,10 @@ Horizons combines both:
 - Build 3D worlds  
 - Design gameplay with nodes  
 
-<img width="889" height="634" alt="pancakerock" src="https://github.com/user-attachments/assets/ec4f7e6e-637c-4b71-b2fc-8e7812cfcd78" />
-
-
 ### Platform
 - Run and play experiences  
 - Connect with other users  
 - Share and access creations  
-
-<img width="466" height="331" alt="logicgates" src="https://github.com/user-attachments/assets/79f4b1d6-ebf4-4dcc-b55f-3f2b6ef1736c" />
 
 ## Getting Started
 
